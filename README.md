@@ -47,20 +47,40 @@ Generate a secure secret key:
 
     .
     ├── app/
+    │   ├── static/
+    │   │   └── css/
+    │   │       └── base.css
+    │   ├── templates/
+    │   │   └── base.html
     │   ├── __init__.py
     │   ├── database.py
     │   ├── settings.py
     │   └── urls.py
     ├── auth/
+    │   ├── static/
+    │   │   └── css/
+    │   │       ├── login.css
+    │   │       └── registration.css
+    │   ├── templates/
+    │   │   ├── login.html
+    │   │   └── registration.html
     │   ├── __init__.py
+    │   ├── app.py
     │   ├── models.py
     │   └── views.py
-    ├── templates/
-    │   ├── login.html
-    │   ├── main.html
-    │   └── registration.html
+    ├── main_page/
+    │   ├── static/
+    │   │   └── css/
+    │   │       └── main.css
+    │   ├── templates/
+    │   │   └── main.html
+    │   ├── __init__.py
+    │   ├── app.py
+    │   └── views.py
     ├── .env.example
+    ├── .gitignore
     ├── LICENSE
+    ├── README.md
     ├── manage.py
     └── requirements.txt
 
