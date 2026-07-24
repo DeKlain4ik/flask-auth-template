@@ -1,61 +1,86 @@
-# Flask Auth Template
+# 🔐 Flask Auth Template
 
-A ready-to-use authentication boilerplate for Flask projects: registration, login, and logout powered by Flask-Login and Flask-SQLAlchemy. Drop it into a new project and skip rewriting auth from scratch every time.
+![Python](https://img.shields.io/badge/python-3.8+-blue.svg)
+![Flask](https://img.shields.io/badge/flask-3.x-green.svg)
+![License](https://img.shields.io/badge/license-MIT-brightgreen.svg)
 
-## Stack
+A ready-to-use authentication boilerplate for Flask projects: registration, login, and logout powered by **Flask-Login** and **Flask-SQLAlchemy**. Drop it into a new project and skip rewriting auth from scratch every time.
 
-- Flask
-- Flask-SQLAlchemy
-- Flask-Login
-- Flask-Migrate
-- python-dotenv
+---
 
-## Setup
+## 🛠 Tech Stack
 
-```bash
-python3 -m venv venv
-source venv/bin/activate  # Windows: venv\Scripts\activate
-pip install -r requirements.txt
+* **Core Framework:** Flask
+* **ORM & Database:** Flask-SQLAlchemy, Flask-Migrate
+* **Authentication:** Flask-Login
+* **Environment:** python-dotenv
 
-cp .env.example .env
-# generate a secret key:
-python -c "import secrets; print(secrets.token_hex(32))"
-# paste it into .env as SECRET_KEY
+---
 
-python manage.py
-```
+## 🚀 Quick Start
 
-The database is created automatically on first run.
+### 1. Clone & Set Up Environment
 
-## Structure
+    python3 -m venv venv
+    source venv/bin/activate
+    pip install -r requirements.txt
 
-app/
-├── init.py
-├── settings.py # Flask app + login_manager
-├── database.py # SQLAlchemy + migrations
-├── urls.py # routes
-auth/
-├── init.py
-├── models.py # User model
-├── views.py # registration_view, login_view
-templates/
-├── registration.html
-├── login.html
-├── main.html
-manage.py
-requirements.txt
-.env.example
+### 2. Configure Environment Variables
 
-## Protected routes
+    cp .env.example .env
 
-The homepage (`/`) requires authentication — unauthenticated users get redirected to `/login`.
+Generate a secure secret key:
 
-## Using this template for a new project
+    python -c "import secrets; print(secrets.token_hex(32))"
 
-1. Click **"Use this template"** on GitHub
-2. `cp .env.example .env` and fill in a fresh `SECRET_KEY`
-3. Update this README for your specific project
+> **Note:** Copy the generated string and paste it into `.env` as `SECRET_KEY`.
 
-## License
+### 3. Run the Application
 
-MIT
+    python manage.py
+
+*The database is initialized automatically on the first launch.*
+
+---
+
+## 📁 Project Structure
+
+    .
+    ├── app/
+    │   ├── __init__.py
+    │   ├── database.py
+    │   ├── settings.py
+    │   └── urls.py
+    ├── auth/
+    │   ├── __init__.py
+    │   ├── models.py
+    │   └── views.py
+    ├── templates/
+    │   ├── login.html
+    │   ├── main.html
+    │   └── registration.html
+    ├── .env.example
+    ├── LICENSE
+    ├── manage.py
+    └── requirements.txt
+
+---
+
+## 🔒 Protected Routes
+
+By default, the homepage (`/`) requires active authentication. Unauthenticated visitors are automatically redirected to `/login`.
+
+---
+
+## 💡 How to Use This Template
+
+1. Click the **"Use this template"** button at the top of this GitHub repository.
+2. Clone your new repository and run `cp .env.example .env`.
+3. Set a fresh `SECRET_KEY` in `.env`.
+4. Customize this `README.md` to match your new project!
+
+---
+
+## 📄 License
+
+This project is open-source and available under the [MIT License](LICENSE).
