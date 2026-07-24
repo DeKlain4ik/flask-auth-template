@@ -1,0 +1,17 @@
+body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;     /* Теперь это центрирует по горизонтали */
+    justify-content: center; /* Теперь это центрирует по вертикали */
+    min-height: 100vh;       /* Растягивает body на весь экран */
+    margin: 0;               /* Убирает стандартные отступы браузера */
+}
+
+form {
+    display: flex;
+    flex-direction: column;  /* Добавьте это, если элементы внутри main тоже должны идти сверху вниз */
+    align-items: center;
+    justify-content: center;
+    width: 100%;       /* Раскомментируйте, если main должен занимать всю ширину */
+    gap: 5vh;
+}
